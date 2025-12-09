@@ -1,0 +1,13 @@
+# Ignore local DB credentials
+sql/config.local.php
+
+# Ignore system files
+Thumbs.db
+Desktop.ini
+
+# Optional: ignore IDE/editor folders
+.vscode/
+.idea/
+
+# Optional: ignore OS junk
+.DS_Store

@@ -1,0 +1,23 @@
+[
+  {
+    "image": "icons/fruit.jpg",
+    "alt": "fruit",
+    "title": "Fresh, Juicy Fruit Selection",
+    "description": "Indulge in our exquisite range of handpicked fruits bursting with flavor and nutrients. From succulent strawberries to tangy oranges, each fruit is carefully selected to ensure the highest quality and taste.",
+    "note": "Available in a variety of seasonal options"
+  },
+  {
+    "image": "icons/vegetable.jpg",
+    "alt": "vegetable",
+    "title": "Organically Grown Vegetables",
+    "description": "Discover the freshest selection of locally sourced, organically grown vegetables. From crisp lettuce to vibrant bell peppers, our vegetables are cultivated with care and dedication to ensure superior taste and nutrition.",
+    "note": "Sustainably grown and harvested"
+  },
+  {
+    "image": "icons/seedling.jpg",
+    "alt": "seedling",
+    "title": "",
+    "description": "Kickstart your garden with our premium quality seedlings. Whether you're a seasoned gardener or a novice, our seedlings are perfect for growing your favorite fruits, vegetables, and herbs at home. Start your gardening journey with us!",
+    "note": "Ideal for home gardening enthusiasts"
+  }
+]

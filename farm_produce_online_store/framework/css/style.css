@@ -1,0 +1,179 @@
+@charset "utf-8";
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css");
+.container{
+    display: block;
+    overflow-x: hidden;
+}
+
+nav{
+    background-color: white;
+}
+
+.navbar-brand img {
+    max-height: 50px;
+}
+
+.navbar-brand{
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: 900;
+     color: #683aa4;
+}
+
+nav{
+	text-align: right;
+}
+
+nav ul li a{
+    color: #a9a9a9;
+    font-size: 18px;
+	text-align: right;
+}
+
+nav ul li a:hover{
+    color: #683aa4;
+}
+
+/* Styling for Hero Section */
+section{
+    padding-bottom: 20px;
+}
+
+section h1{
+    text-transform: uppercase;
+    font-weight: 900;
+    color: #683aa4;
+    text-align: left;
+    margin-bottom: 20px;
+} 
+ 
+section p{
+    font-size: 16px;
+    font-weight: 300;
+}
+ 
+button{
+    border-radius: 50px !important;
+}
+
+#hero .col{
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#hero .img-col{
+    justify-content: flex-end;
+}
+ 
+#hero img{
+    max-width: 100%;
+    width: 100%;
+}
+
+/* Styling for the cards */
+#hero .card{
+    box-shadow: 11px 7px 16px #f9f9f9;
+    border: 0;
+    text-align: center;
+	width: 80%;
+}
+
+ #hero .cards .card{
+    width: 18rem;
+}
+
+/* Styling for Icons if added */
+ #hero .icon{
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+#contact .icon{
+    width: 50px;
+    height: 50px;
+}
+
+.text {
+    font-size: 25px; /* Adjust the font size as needed */
+}
+
+/* Custom CSS for layout */
+.product-section {
+	display: flex;
+    flex-wrap: wrap;
+}
+
+.product-card {
+	width: calc(50% - 20px);
+    margin: 10px;
+}
+
+.fixed-products {
+    display: none;
+}
+
+.show-fixed-products .fixed-products {
+    display: block;
+}
+
+.alertCSS{
+	text-align: left;
+    color: red;
+    padding: 0;
+    font-size: 15px;
+    font-style: italic;
+}
+.error-count-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pagination button {
+    padding: 8px 16px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+}
+
+.pagination button.active {
+    background-color: #4CAF50;
+    color: white;
+    border: 1px solid #4CAF50;
+}
+
+.pagination button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.custom-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.custom-close:hover {
+    color: #999;
+}
+
+
+
+
+
+

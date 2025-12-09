@@ -1,0 +1,5 @@
+1. Create three database tables follow the scripts in vueproject.sql
+2. for config.php, email.php, and ordersql.php : open the files, find the statements as below, change to your own login credentials in both files. 
+/****connect to the mysql database, provide the appropriate credentials****/
+$db = mysqli_connect('localhost', 'root', '', ' vueproject');
+3. Upload the entire folder to your localhost, run your web application from a browser.
